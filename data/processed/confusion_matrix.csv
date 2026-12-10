@@ -1,0 +1,8 @@
+,Benign,BruteForce,DDoS,DoS,Malware,Port_Scan,Web_Attack
+Benign,538,4,3,7,1,14,12
+BruteForce,0,533,0,0,0,0,0
+DDoS,8,0,523,31,0,0,19
+DoS,3,0,33,437,0,0,71
+Malware,0,0,0,0,373,6,0
+Port_Scan,2,3,0,1,2,592,0
+Web_Attack,16,0,17,23,0,0,344

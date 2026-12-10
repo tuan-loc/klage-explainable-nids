@@ -1,0 +1,22 @@
+{
+  "src_port_col": "Source Port",
+  "dst_port_col": "Destination Port",
+  "proto_col": "proto_enc",
+  "label_col": "Label",
+  "category_col": "category_enc",
+  "selected_features": [
+    "Packet Length Variance",
+    "Bwd Packet Length Max",
+    "Total Length of Fwd Packets",
+    "Packet Length Mean",
+    "Max Packet Length",
+    "Fwd Packet Length Max",
+    "Init_Win_bytes_forward",
+    "Fwd Packet Length Mean",
+    "Fwd Header Length",
+    "Flow IAT Max",
+    "Bwd Header Length",
+    "Init_Win_bytes_backward",
+    "Fwd IAT Std"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "connection_idx": 137,
+  "lime": {
+    "category": "Benign",
+    "top_features": [
+      {
+        "feature": "1039.00 < sp_Flow IAT Max <= 1374416.00",
+        "weight": 3.693761309012395e-05
+      },
+      {
+        "feature": "sp_Fwd IAT Std <= 0.00",
+        "weight": 3.498267482888624e-05
+      },
+      {
+        "feature": "sp_Init_Win_bytes_forward <= 274.00",
+        "weight": 1.848781228516663e-05
+      },
+      {
+        "feature": "dp_Fwd Header Length <= 50.29",
+        "weight": -1.8335107687096975e-05
+      },
+      {
+        "feature": "34.00 < sp_Bwd Packet Length Max <= 2172.00",
+        "weight": 1.288815386339916e-05
+      }
+    ]
+  },
+  "shap": {
+    "category": "Benign",
+    "top_features": [
+      {
+        "feature": "sp_Flow IAT Max",
+        "weight": 4.639467505995796e-05
+      },
+      {
+        "feature": "sp_Fwd IAT Std",
+        "weight": 4.255293346945093e-05
+      },
+      {
+        "feature": "sp_Init_Win_bytes_forward",
+        "weight": 1.1784238223580415e-05
+      },
+      {
+        "feature": "dp_Init_Win_bytes_forward",
+        "weight": 5.432370242396513e-06
+      },
+      {
+        "feature": "sp_Packet Length Mean",
+        "weight": 0.0
+      }
+    ]
+  }
+}

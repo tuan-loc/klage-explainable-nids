@@ -1,0 +1,8 @@
+{
+  "original_nodes": 14132,
+  "pruned_nodes": 6196,
+  "prune_fraction": 0.5615624115482593,
+  "theta": 0.5286338957330445,
+  "non_benign_connection_retention_rate": 0.49617918313570486,
+  "all_categories_represented": true
+}

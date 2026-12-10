@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY:?set GROQ_API_KEY in .env to enable on-demand LLM reports}
+      - CAPTURE_INTERFACE=${CAPTURE_INTERFACE:-}
+    volumes:
+      - ./data/processed:/data/processed:ro
+    expose:
+      - "8000"
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  dashboard:
+    build: ./dashboard
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+    restart: unless-stopped

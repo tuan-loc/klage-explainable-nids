@@ -1,0 +1,34 @@
+{
+  "per_connection_jaccard": {
+    "2027": {
+      "category": "Benign",
+      "lime_shap_top5_jaccard": 0.1111111111111111
+    },
+    "12917": {
+      "category": "Malware",
+      "lime_shap_top5_jaccard": 0.25
+    },
+    "17275": {
+      "category": "Web_Attack",
+      "lime_shap_top5_jaccard": 0.25
+    },
+    "5113": {
+      "category": "BruteForce",
+      "lime_shap_top5_jaccard": 0.25
+    },
+    "10027": {
+      "category": "DoS",
+      "lime_shap_top5_jaccard": 1.0
+    },
+    "7337": {
+      "category": "DDoS",
+      "lime_shap_top5_jaccard": 0.25
+    },
+    "14699": {
+      "category": "Port_Scan",
+      "lime_shap_top5_jaccard": 0.6666666666666666
+    }
+  },
+  "mean_lime_shap_jaccard": 0.3968253968253968,
+  "lime_stability_jaccard": 0.30952380952380953
+}

@@ -1,0 +1,7 @@
+{
+  "in_dim": 16,
+  "hidden_dim": 32,
+  "embed_dim": 16,
+  "num_classes": 7,
+  "num_selected_features": 13
+}

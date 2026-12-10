@@ -1,0 +1,177 @@
+{
+  "2027": {
+    "category": "Benign",
+    "top_features": [
+      {
+        "feature": "sp_Fwd IAT Std",
+        "weight": 0.00017979986256286178
+      },
+      {
+        "feature": "sp_Flow IAT Max",
+        "weight": 0.0001643705940274364
+      },
+      {
+        "feature": "dp_Packet Length Variance",
+        "weight": 0.00010980117064164376
+      },
+      {
+        "feature": "dp_Bwd Packet Length Max",
+        "weight": 6.87906448376198e-05
+      },
+      {
+        "feature": "dp_Init_Win_bytes_forward",
+        "weight": -6.627399756823076e-05
+      }
+    ]
+  },
+  "12917": {
+    "category": "Malware",
+    "top_features": [
+      {
+        "feature": "sp_Flow IAT Max",
+        "weight": 0.00014330670092159802
+      },
+      {
+        "feature": "sp_Fwd IAT Std",
+        "weight": 0.0001342077231898978
+      },
+      {
+        "feature": "dp_Flow IAT Max",
+        "weight": 2.9987133639966446e-05
+      },
+      {
+        "feature": "sp_Init_Win_bytes_forward",
+        "weight": 2.3882627870980786e-05
+      },
+      {
+        "feature": "sp_Packet Length Mean",
+        "weight": 2.0253872386757425e-05
+      }
+    ]
+  },
+  "17275": {
+    "category": "Web_Attack",
+    "top_features": [
+      {
+        "feature": "sp_Flow IAT Max",
+        "weight": 0.012257280826442845
+      },
+      {
+        "feature": "sp_Fwd IAT Std",
+        "weight": 0.008812497780997021
+      },
+      {
+        "feature": "sp_Init_Win_bytes_forward",
+        "weight": 0.002621015331365087
+      },
+      {
+        "feature": "sp_Packet Length Mean",
+        "weight": 0.002247512459018841
+      },
+      {
+        "feature": "sp_Bwd Packet Length Max",
+        "weight": 0.0016288495810794544
+      }
+    ]
+  },
+  "5113": {
+    "category": "BruteForce",
+    "top_features": [
+      {
+        "feature": "sp_Flow IAT Max",
+        "weight": 5.5263476884877666e-05
+      },
+      {
+        "feature": "sp_Fwd IAT Std",
+        "weight": 5.5211716860566076e-05
+      },
+      {
+        "feature": "dp_Flow IAT Max",
+        "weight": 1.0212142219516584e-05
+      },
+      {
+        "feature": "dp_Fwd IAT Std",
+        "weight": 7.852132407315576e-06
+      },
+      {
+        "feature": "dp_Packet Length Mean",
+        "weight": 2.7752733641112665e-06
+      }
+    ]
+  },
+  "10027": {
+    "category": "DoS",
+    "top_features": [
+      {
+        "feature": "sp_Init_Win_bytes_forward",
+        "weight": -0.0007956993129201338
+      },
+      {
+        "feature": "sp_Packet Length Mean",
+        "weight": 0.0006443642361882727
+      },
+      {
+        "feature": "sp_Packet Length Variance",
+        "weight": 0.0004387532408042243
+      },
+      {
+        "feature": "sp_Bwd Packet Length Max",
+        "weight": 0.0003765888572233296
+      },
+      {
+        "feature": "sp_Max Packet Length",
+        "weight": 0.00022362473397072717
+      }
+    ]
+  },
+  "7337": {
+    "category": "DDoS",
+    "top_features": [
+      {
+        "feature": "sp_Fwd IAT Std",
+        "weight": 0.028683423414881122
+      },
+      {
+        "feature": "sp_Flow IAT Max",
+        "weight": 0.021064646779354212
+      },
+      {
+        "feature": "sp_Init_Win_bytes_forward",
+        "weight": 0.005648637326392591
+      },
+      {
+        "feature": "sp_Packet Length Variance",
+        "weight": -0.0020841655377556393
+      },
+      {
+        "feature": "sp_Bwd Packet Length Max",
+        "weight": -0.001510266349684033
+      }
+    ]
+  },
+  "14699": {
+    "category": "Port_Scan",
+    "top_features": [
+      {
+        "feature": "dp_Flow IAT Max",
+        "weight": 0.03693528220960628
+      },
+      {
+        "feature": "dp_Bwd Packet Length Max",
+        "weight": 0.035907750657162944
+      },
+      {
+        "feature": "dp_Packet Length Mean",
+        "weight": 0.03542969986264795
+      },
+      {
+        "feature": "dp_Packet Length Variance",
+        "weight": 0.03248902568121037
+      },
+      {
+        "feature": "dp_Max Packet Length",
+        "weight": 0.02944048184895897
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x_size": 16,
+  "hidden_size": 16,
+  "num_layers": 4,
+  "num_heads": 2,
+  "intermediate_size": 32,
+  "dropout": 0.3,
+  "max_wl_role_index": 2344,
+  "max_hop_dis_index": 101,
+  "max_inti_pos_index": 12,
+  "k_max": 10,
+  "hop_unreachable": 99
+}

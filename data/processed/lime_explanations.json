@@ -1,0 +1,177 @@
+{
+  "2027": {
+    "category": "Benign",
+    "top_features": [
+      {
+        "feature": "8.67 < sp_Fwd Packet Length Mean <= 36.00",
+        "weight": -0.00017236913103734836
+      },
+      {
+        "feature": "dp_Packet Length Variance <= 112.38",
+        "weight": 0.00011467249595404465
+      },
+      {
+        "feature": "274.00 < sp_Init_Win_bytes_forward <= 8192.00",
+        "weight": 0.00010935043949436455
+      },
+      {
+        "feature": "dp_Total Length of Fwd Packets <= 59.90",
+        "weight": -9.425315332663097e-05
+      },
+      {
+        "feature": "dp_Max Packet Length <= 23.91",
+        "weight": 9.379039116133196e-05
+      }
+    ]
+  },
+  "12917": {
+    "category": "Malware",
+    "top_features": [
+      {
+        "feature": "1039.00 < sp_Flow IAT Max <= 1374416.00",
+        "weight": 0.00014633243367379912
+      },
+      {
+        "feature": "23.91 < dp_Max Packet Length <= 627.85",
+        "weight": 6.743123570890714e-05
+      },
+      {
+        "feature": "0.00 < sp_Fwd IAT Std <= 428741.19",
+        "weight": 6.24239056206946e-05
+      },
+      {
+        "feature": "56.00 < sp_Bwd Header Length <= 136.00",
+        "weight": 4.324550135883022e-05
+      },
+      {
+        "feature": "dp_Init_Win_bytes_forward <= 10039.43",
+        "weight": -4.0653526483808425e-05
+      }
+    ]
+  },
+  "17275": {
+    "category": "Web_Attack",
+    "top_features": [
+      {
+        "feature": "1374416.00 < sp_Flow IAT Max <= 5836097.00",
+        "weight": 0.010974497440020799
+      },
+      {
+        "feature": "428741.19 < sp_Fwd IAT Std <= 3740662.75",
+        "weight": 0.006391368598949981
+      },
+      {
+        "feature": "50.29 < dp_Fwd Header Length <= 210.66",
+        "weight": -0.004754810913879227
+      },
+      {
+        "feature": "18.98 < dp_Fwd Packet Length Max <= 110.76",
+        "weight": -0.004735260451341623
+      },
+      {
+        "feature": "47.30 < dp_Bwd Header Length <= 147.50",
+        "weight": 0.00472175641630447
+      }
+    ]
+  },
+  "5113": {
+    "category": "BruteForce",
+    "top_features": [
+      {
+        "feature": "sp_Flow IAT Max <= 1039.00",
+        "weight": 5.840505099994101e-05
+      },
+      {
+        "feature": "0.00 < sp_Fwd IAT Std <= 428741.19",
+        "weight": 3.769132060118171e-05
+      },
+      {
+        "feature": "2.00 < sp_Total Length of Fwd Packets <= 30.00",
+        "weight": -3.4814372056419326e-05
+      },
+      {
+        "feature": "dp_Total Length of Fwd Packets > 615.35",
+        "weight": 2.910204737497797e-05
+      },
+      {
+        "feature": "180.09 < dp_Init_Win_bytes_backward <= 289.73",
+        "weight": 2.7578212829428427e-05
+      }
+    ]
+  },
+  "10027": {
+    "category": "DoS",
+    "top_features": [
+      {
+        "feature": "sp_Init_Win_bytes_forward > 18696.00",
+        "weight": -0.0014260670733901384
+      },
+      {
+        "feature": "sp_Packet Length Mean > 354.89",
+        "weight": 0.0008053809113135372
+      },
+      {
+        "feature": "sp_Bwd Packet Length Max > 2172.00",
+        "weight": 0.0006216688535325821
+      },
+      {
+        "feature": "sp_Packet Length Variance > 1045015.62",
+        "weight": 0.0005642112499307647
+      },
+      {
+        "feature": "sp_Max Packet Length > 2175.00",
+        "weight": 0.000517423710732671
+      }
+    ]
+  },
+  "7337": {
+    "category": "DDoS",
+    "top_features": [
+      {
+        "feature": "sp_Init_Win_bytes_forward <= 274.00",
+        "weight": 0.010105084685658499
+      },
+      {
+        "feature": "1374416.00 < sp_Flow IAT Max <= 5836097.00",
+        "weight": 0.009985111750522423
+      },
+      {
+        "feature": "59.90 < dp_Total Length of Fwd Packets <= 615.35",
+        "weight": -0.007724448847504212
+      },
+      {
+        "feature": "2263323.50 < dp_Flow IAT Max <= 26115890.00",
+        "weight": 0.007036982226279702
+      },
+      {
+        "feature": "2.00 < sp_Fwd Packet Length Mean <= 8.67",
+        "weight": -0.006618089542409999
+      }
+    ]
+  },
+  "14699": {
+    "category": "Port_Scan",
+    "top_features": [
+      {
+        "feature": "dp_Packet Length Mean <= 9.78",
+        "weight": 0.02882388191459805
+      },
+      {
+        "feature": "dp_Bwd Packet Length Max <= 16.95",
+        "weight": 0.027131234182888528
+      },
+      {
+        "feature": "dp_Flow IAT Max <= 284976.03",
+        "weight": 0.026759996636740533
+      },
+      {
+        "feature": "dp_Packet Length Variance <= 112.38",
+        "weight": 0.026227822184608694
+      },
+      {
+        "feature": "sp_Flow IAT Max <= 1039.00",
+        "weight": 0.0230047168647167
+      }
+    ]
+  }
+}

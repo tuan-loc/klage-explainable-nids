@@ -1,0 +1,14 @@
+{
+  "grounding_mean_by_llm": {
+    "gemini": 5.0,
+    "groq": 4.809523809523809
+  },
+  "grounding_std_by_llm": {
+    "gemini": 0.0,
+    "groq": 0.8728715609439694
+  },
+  "base_mode_label_mention_rate_by_llm": {
+    "gemini": 0.0,
+    "groq": 0.5714285714285714
+  }
+}

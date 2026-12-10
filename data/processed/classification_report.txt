@@ -1,0 +1,13 @@
+              precision    recall  f1-score   support
+
+      Benign       0.95      0.93      0.94       579
+  BruteForce       0.99      1.00      0.99       533
+        DDoS       0.91      0.90      0.90       581
+         DoS       0.88      0.80      0.84       544
+     Malware       0.99      0.98      0.99       379
+   Port_Scan       0.97      0.99      0.98       600
+  Web_Attack       0.77      0.86      0.81       400
+
+    accuracy                           0.92      3616
+   macro avg       0.92      0.92      0.92      3616
+weighted avg       0.92      0.92      0.92      3616
